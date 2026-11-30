@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-11-29T15:31:00+00:00",
+ "generated_at": "2026-11-30T19:07:55+00:00",
  "orgs": [
   {
    "key": "ASI",
@@ -3047,7 +3047,7 @@
    "skiladi": []
   },
   "158-36": {
-   "fetched_at": "2026-11-29T15:30:29+00:00",
+   "fetched_at": "2026-11-30T19:07:30+00:00",
    "vidtakendur": [
     "Jafnréttisstofa",
     "Lögmannafélag Íslands",
@@ -3175,7 +3175,7 @@
    "skiladi": []
   },
   "158-295": {
-   "fetched_at": "2026-11-29T15:30:37+00:00",
+   "fetched_at": "2026-11-30T19:07:38+00:00",
    "vidtakendur": [
     "AMSIS",
     "Barnaheill",
@@ -3974,7 +3974,7 @@
    ]
   },
   "158-294": {
-   "fetched_at": "2026-11-29T15:30:38+00:00",
+   "fetched_at": "2026-11-30T19:07:39+00:00",
    "vidtakendur": [
     "Almannavarnanefnd höfuðborgarsvæðisins",
     "Barnaheill",
@@ -4268,6 +4268,18 @@
      "tegund": "umsögn",
      "dags": "2026-11-25",
      "link": "http://www.althingi.is/altext/erindi/158/158-1133.pdf"
+    },
+    {
+     "sendandi": "Embætti landlæknis",
+     "tegund": "umsögn",
+     "dags": "2026-11-30",
+     "link": "http://www.althingi.is/altext/erindi/158/158-1225.pdf"
+    },
+    {
+     "sendandi": "Ríkislögreglustjóri",
+     "tegund": "umsögn",
+     "dags": "2026-11-30",
+     "link": "http://www.althingi.is/altext/erindi/158/158-1226.pdf"
     }
    ],
    "heimild": "xml",
@@ -4292,7 +4304,7 @@
    ]
   },
   "158-293": {
-   "fetched_at": "2026-11-29T15:30:39+00:00",
+   "fetched_at": "2026-11-30T19:07:40+00:00",
    "vidtakendur": [
     "Byggðastofnun",
     "Kauphöll Íslands hf.",
@@ -4317,7 +4329,7 @@
    "skiladi": []
   },
   "158-292": {
-   "fetched_at": "2026-11-29T15:30:41+00:00",
+   "fetched_at": "2026-11-30T19:07:41+00:00",
    "vidtakendur": [
     "Alþýðusamband Íslands (ASÍ)",
     "BMH ehf.",
@@ -4386,7 +4398,7 @@
    ]
   },
   "158-291": {
-   "fetched_at": "2026-11-29T15:30:42+00:00",
+   "fetched_at": "2026-11-30T19:07:42+00:00",
    "vidtakendur": [
     "Diabetes Íslands",
     "Einstök börn, foreldrafélag",
@@ -4455,6 +4467,12 @@
      "tegund": "umsögn",
      "dags": "2026-11-25",
      "link": "http://www.althingi.is/altext/erindi/158/158-1138.pdf"
+    },
+    {
+     "sendandi": "Íslensk erfðagreining ehf",
+     "tegund": "umsögn",
+     "dags": "2026-11-30",
+     "link": "http://www.althingi.is/altext/erindi/158/158-1236.pdf"
     }
    ],
    "heimild": "xml",
@@ -4465,7 +4483,7 @@
    "skiladi": []
   },
   "158-290": {
-   "fetched_at": "2026-11-29T15:30:43+00:00",
+   "fetched_at": "2026-11-30T19:07:43+00:00",
    "vidtakendur": [
     "Embætti landlæknis",
     "Félag heyrnarlausra",
@@ -4573,7 +4591,7 @@
    ]
   },
   "158-284": {
-   "fetched_at": "2026-11-29T15:30:47+00:00",
+   "fetched_at": "2026-11-30T19:07:46+00:00",
    "vidtakendur": [
     "Félag atvinnurekenda",
     "Félag íslenskra bifreiðaeigenda",
@@ -4662,7 +4680,7 @@
    ]
   },
   "158-283": {
-   "fetched_at": "2026-11-29T15:30:49+00:00",
+   "fetched_at": "2026-11-30T19:07:47+00:00",
    "vidtakendur": [
     "HS Orka hf.",
     "HS Veitur hf.",
@@ -4700,6 +4718,12 @@
      "tegund": "umsögn",
      "dags": "2026-11-26",
      "link": "http://www.althingi.is/altext/erindi/158/158-1164.pdf"
+    },
+    {
+     "sendandi": "Landvernd",
+     "tegund": "umsögn",
+     "dags": "2026-11-29",
+     "link": "http://www.althingi.is/altext/erindi/158/158-1214.pdf"
     }
    ],
    "heimild": "xml",
@@ -4712,7 +4736,7 @@
    ]
   },
   "158-282": {
-   "fetched_at": "2026-11-29T15:30:50+00:00",
+   "fetched_at": "2026-11-30T19:07:48+00:00",
    "vidtakendur": [
     "Héraðssaksóknari",
     "Kvenréttindafélag Íslands",
@@ -4853,7 +4877,7 @@
    "skiladi": []
   },
   "158-281": {
-   "fetched_at": "2026-11-29T15:30:51+00:00",
+   "fetched_at": "2026-11-30T19:07:49+00:00",
    "vidtakendur": [
     "Fjarskiptastofa",
     "Fjölmiðlanefnd",
@@ -4960,7 +4984,7 @@
    ]
   },
   "158-258": {
-   "fetched_at": "2026-11-29T15:30:52+00:00",
+   "fetched_at": "2026-11-30T19:07:50+00:00",
    "vidtakendur": [
     "Dýraverndarsamband Íslands",
     "Fuglavernd",
@@ -5081,7 +5105,7 @@
    "skiladi": []
   },
   "158-235": {
-   "fetched_at": "2026-11-29T15:30:53+00:00",
+   "fetched_at": "2026-11-30T19:07:51+00:00",
    "vidtakendur": [
     "Félag íþrótta-, æskulýðs- og tómstundafulltrúa",
     "Félag náms- og starfsráðgjafa",
@@ -5306,7 +5330,7 @@
    ]
   },
   "158-232": {
-   "fetched_at": "2026-11-29T15:30:54+00:00",
+   "fetched_at": "2026-11-30T19:07:52+00:00",
    "vidtakendur": [
     "Dýraverndarsamband Íslands",
     "Embætti landlæknis",
@@ -6459,7 +6483,7 @@
    ]
   },
   "158-198": {
-   "fetched_at": "2026-11-29T15:30:56+00:00",
+   "fetched_at": "2026-11-30T19:07:53+00:00",
    "vidtakendur": [
     "Árvakur hf",
     "Birtingur útgáfufélag ehf.",
@@ -7736,7 +7760,7 @@
    ]
   },
   "158-12": {
-   "fetched_at": "2026-11-29T15:30:57+00:00",
+   "fetched_at": "2026-11-30T19:07:53+00:00",
    "vidtakendur": [
     "Félag framhaldsskólakennara",
     "Fjölbrautaskóli Suðurlands",
@@ -9308,7 +9332,7 @@
    ]
   },
   "158-313": {
-   "fetched_at": "2026-11-29T15:30:35+00:00",
+   "fetched_at": "2026-11-30T19:07:37+00:00",
    "vidtakendur": [
     "Akureyrarbær",
     "Alþýðusamband Íslands (ASÍ)",
@@ -9631,6 +9655,12 @@
      "tegund": "umsögn",
      "dags": "2026-11-27",
      "link": "http://www.althingi.is/altext/erindi/158/158-1178.pdf"
+    },
+    {
+     "sendandi": "Sveitarfélagið Árborg",
+     "tegund": "umsögn",
+     "dags": "2026-11-30",
+     "link": "http://www.althingi.is/altext/erindi/158/158-1231.pdf"
     }
    ],
    "heimild": "xml",
@@ -9652,7 +9682,7 @@
    ]
   },
   "158-286": {
-   "fetched_at": "2026-11-29T15:30:44+00:00",
+   "fetched_at": "2026-11-30T19:07:44+00:00",
    "vidtakendur": [
     "Akureyrarbær",
     "Alþýðusamband Íslands (ASÍ)",
@@ -9824,6 +9854,30 @@
      "tegund": "umsögn",
      "dags": "2026-11-27",
      "link": "http://www.althingi.is/altext/erindi/158/158-1186.pdf"
+    },
+    {
+     "sendandi": "BSRB",
+     "tegund": "umsögn",
+     "dags": "2026-11-27",
+     "link": "http://www.althingi.is/altext/erindi/158/158-1211.pdf"
+    },
+    {
+     "sendandi": "Dalabyggð",
+     "tegund": "umsögn",
+     "dags": "2026-11-27",
+     "link": "http://www.althingi.is/altext/erindi/158/158-1212.pdf"
+    },
+    {
+     "sendandi": "Lúðvík Júlíusson",
+     "tegund": "umsögn",
+     "dags": "2026-11-27",
+     "link": "http://www.althingi.is/altext/erindi/158/158-1213.pdf"
+    },
+    {
+     "sendandi": "Samtök skattgreiðenda",
+     "tegund": "umsögn",
+     "dags": "2026-11-30",
+     "link": "http://www.althingi.is/altext/erindi/158/158-1229.pdf"
     }
    ],
    "heimild": "xml",
@@ -9834,11 +9888,12 @@
     "KI"
    ],
    "skiladi": [
-    "ASI"
+    "ASI",
+    "BSRB"
    ]
   },
   "158-285": {
-   "fetched_at": "2026-11-29T15:30:46+00:00",
+   "fetched_at": "2026-11-30T19:07:45+00:00",
    "vidtakendur": [
     "Akureyrarbær",
     "Árneshreppur",
@@ -9933,6 +9988,12 @@
      "tegund": "umsögn",
      "dags": "2026-11-26",
      "link": "http://www.althingi.is/altext/erindi/158/158-1156.pdf"
+    },
+    {
+     "sendandi": "Persónuvernd",
+     "tegund": "umsögn",
+     "dags": "2026-11-30",
+     "link": "http://www.althingi.is/altext/erindi/158/158-1233.pdf"
     }
    ],
    "heimild": "xml",
@@ -9943,7 +10004,7 @@
    "skiladi": []
   },
   "158-314": {
-   "fetched_at": "2026-11-29T15:30:34+00:00",
+   "fetched_at": "2026-11-30T19:07:36+00:00",
    "vidtakendur": [
     "Árvakur hf",
     "Blaðamannafélag Íslands",
@@ -10001,7 +10062,7 @@
    "skiladi": []
   },
   "158-329": {
-   "fetched_at": "2026-11-29T15:30:31+00:00",
+   "fetched_at": "2026-11-30T19:07:33+00:00",
    "vidtakendur": [
     "Bændasamtök Íslands",
     "Deloitte ehf.",
@@ -10015,7 +10076,26 @@
     "Viðskiptaráð Íslands",
     "efnahags- og viðskiptanefnd"
    ],
-   "erindi": [],
+   "erindi": [
+    {
+     "sendandi": "ÖBÍ réttindasamtök",
+     "tegund": "umsögn",
+     "dags": "2026-11-30",
+     "link": "http://www.althingi.is/altext/erindi/158/158-1220.pdf"
+    },
+    {
+     "sendandi": "Félag atvinnurekenda",
+     "tegund": "umsögn",
+     "dags": "2026-11-30",
+     "link": "http://www.althingi.is/altext/erindi/158/158-1232.pdf"
+    },
+    {
+     "sendandi": "Skatturinn",
+     "tegund": "umsögn",
+     "dags": "2026-11-30",
+     "link": "http://www.althingi.is/altext/erindi/158/158-1234.pdf"
+    }
+   ],
    "heimild": "xml",
    "villa": "",
    "beidni_til": [
@@ -10025,10 +10105,12 @@
     "SVTH",
     "VI"
    ],
-   "skiladi": []
+   "skiladi": [
+    "FA"
+   ]
   },
   "158-328": {
-   "fetched_at": "2026-11-29T15:30:33+00:00",
+   "fetched_at": "2026-11-30T19:07:34+00:00",
    "vidtakendur": [
     "Bláskógabyggð",
     "Bændasamtök Íslands",
@@ -10143,6 +10225,18 @@
      "tegund": "umsögn",
      "dags": "2026-11-27",
      "link": "http://www.althingi.is/altext/erindi/158/158-1180.pdf"
+    },
+    {
+     "sendandi": "Þjóðskjalasafn Íslands",
+     "tegund": "umsögn",
+     "dags": "2026-11-30",
+     "link": "http://www.althingi.is/altext/erindi/158/158-1230.pdf"
+    },
+    {
+     "sendandi": "Drífa Kristjánsdóttir",
+     "tegund": "umsögn",
+     "dags": "2026-11-30",
+     "link": "http://www.althingi.is/altext/erindi/158/158-1235.pdf"
     }
    ],
    "heimild": "xml",
@@ -10157,7 +10251,7 @@
    "skiladi": []
   },
   "158-340": {
-   "fetched_at": "2026-11-29T15:30:30+00:00",
+   "fetched_at": "2026-11-30T19:07:31+00:00",
    "vidtakendur": [
     "Embætti landlæknis",
     "Fjarskiptastofa",

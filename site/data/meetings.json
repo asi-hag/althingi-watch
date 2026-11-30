@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-29T15:30:26+00:00",
+  "generated_at": "2026-11-30T19:07:30+00:00",
   "lthing": 158,
   "items": [
     {
@@ -1117,9 +1117,30 @@
     },
     {
       "kind": "nefndarfundur",
+      "title": "allsherjar- og menntamálanefnd — 2026-11-30 (í Smiðju)",
+      "link": "http://www.althingi.is/thingnefndir/dagskra-nefndarfunda/?nfaerslunr=29044",
+      "published": "2026-11-30",
+      "nefnd": "allsherjar- og menntamálanefnd"
+    },
+    {
+      "kind": "nefndarfundur",
       "title": "stjórnskipunar- og eftirlitsnefnd — 2026-12-02 kl. 09:00 (í Smiðju)",
       "link": "http://www.althingi.is/thingnefndir/dagskra-nefndarfunda/?nfaerslunr=29025",
       "published": "2026-12-02",
+      "nefnd": "stjórnskipunar- og eftirlitsnefnd"
+    },
+    {
+      "kind": "nefndarfundur",
+      "title": "umhverfis- og samgöngunefnd — 2026-12-03 kl. 09:00 (í Smiðju)",
+      "link": "http://www.althingi.is/thingnefndir/dagskra-nefndarfunda/?nfaerslunr=29039",
+      "published": "2026-12-03",
+      "nefnd": "umhverfis- og samgöngunefnd"
+    },
+    {
+      "kind": "nefndarfundur",
+      "title": "stjórnskipunar- og eftirlitsnefnd — 2026-12-03 kl. 11:00 (í Smiðju)",
+      "link": "http://www.althingi.is/thingnefndir/dagskra-nefndarfunda/?nfaerslunr=29026",
+      "published": "2026-12-03",
       "nefnd": "stjórnskipunar- og eftirlitsnefnd"
     },
     {
