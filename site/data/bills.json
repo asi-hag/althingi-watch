@@ -1,7 +1,28 @@
 {
-  "generated_at": "2026-12-04T14:47:55+00:00",
+  "generated_at": "2026-12-05T15:34:45+00:00",
   "lthing": 158,
   "items": [
+    {
+      "kind": "skjol",
+      "title": "Skjal nr. 560 - mál 402: fjáraukalög 2026",
+      "link": "https://www.althingi.is/altext/158/s/560.html?utm_medium=rss",
+      "published": "2026-12-04",
+      "summary": "Stjórnarfrumvarp. Flutningsmaður: fjmrh."
+    },
+    {
+      "kind": "skjol",
+      "title": "Skjal nr. 559 - mál 401: heimsendingarþjónusta ÁTVR",
+      "link": "https://www.althingi.is/altext/158/s/559.html?utm_medium=rss",
+      "published": "2026-12-04",
+      "summary": "Fsp. til skrifl. svars. Flutningsmaður: SÖH"
+    },
+    {
+      "kind": "skjol",
+      "title": "Skjal nr. 558 - mál 332: staðfesting ákvarðana sameiginlegu EES-nefndarinnar um breytingu á XXII. og IX. viðauka og um breytingu á bókun 26 um valdsvið o.fl. (félagaréttur, fjármálaþjónusta o.fl.)",
+      "link": "https://www.althingi.is/altext/158/s/558.html?utm_medium=rss",
+      "published": "2026-12-04",
+      "summary": "Nefndarálit. Flutningsmaður: ut"
+    },
     {
       "kind": "skjol",
       "title": "Skjal nr. 555 - mál 132: landsáætlun vegna sjaldgæfra sjúkdóma fyrir árin 2027--2031",
@@ -680,27 +701,6 @@
       "link": "https://www.althingi.is/altext/158/s/462.html?utm_medium=rss",
       "published": "2026-11-23",
       "summary": "Lög frá Alþingi. Flutningsmaður: mennta- og barnamrh."
-    },
-    {
-      "kind": "skjol",
-      "title": "Skjal nr. 461 - mál 355: könnun á samstarfi við ríki utan Evrópu um móttöku einstaklinga sem sótt hafa um alþjóðlega vernd",
-      "link": "https://www.althingi.is/altext/158/s/461.html?utm_medium=rss",
-      "published": "2026-11-23",
-      "summary": "Þáltill.. Flutningsmaður: JGH"
-    },
-    {
-      "kind": "skjol",
-      "title": "Skjal nr. 459 - mál 353: uppbygging og rekstur hjúkrunarheimila í Hafnarfirði",
-      "link": "https://www.althingi.is/altext/158/s/459.html?utm_medium=rss",
-      "published": "2026-11-23",
-      "summary": "Fsp. til skrifl. svars. Flutningsmaður: ÁRÞ"
-    },
-    {
-      "kind": "skjol",
-      "title": "Skjal nr. 458 - mál 352: gjafsóknarnefnd",
-      "link": "https://www.althingi.is/altext/158/s/458.html?utm_medium=rss",
-      "published": "2026-11-23",
-      "summary": "Fsp. til skrifl. svars. Flutningsmaður: GIK"
     }
   ]
 }
