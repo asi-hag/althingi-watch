@@ -1,7 +1,35 @@
 {
-  "generated_at": "2026-12-10T22:37:17+00:00",
+  "generated_at": "2026-12-11T23:25:24+00:00",
   "lthing": 158,
   "items": [
+    {
+      "kind": "skjol",
+      "title": "Skjal nr. 598 - mál 334: stuðningsúrræði Menntasjóðs námsmanna",
+      "link": "https://www.althingi.is/altext/158/s/598.html?utm_medium=rss",
+      "published": "2026-12-11",
+      "summary": "Svar. Flutningsmaður: mennrh."
+    },
+    {
+      "kind": "skjol",
+      "title": "Skjal nr. 609 - mál 1: fjárlög 2027",
+      "link": "https://www.althingi.is/altext/158/s/609.html?utm_medium=rss",
+      "published": "2026-12-11",
+      "summary": "Breytingartillaga. Flutningsmaður: NTF"
+    },
+    {
+      "kind": "skjol",
+      "title": "Skjal nr. 608 - mál 1: fjárlög 2027",
+      "link": "https://www.althingi.is/altext/158/s/608.html?utm_medium=rss",
+      "published": "2026-12-11",
+      "summary": "Breytingartillaga. Flutningsmaður: am"
+    },
+    {
+      "kind": "skjol",
+      "title": "Skjal nr. 595 - mál 155: varfærniskröfur til verðbréfafyrirtækja",
+      "link": "https://www.althingi.is/altext/158/s/595.html?utm_medium=rss",
+      "published": "2026-12-10",
+      "summary": "Nefndarálit með breytingatillögu. Flutningsmaður: ev"
+    },
     {
       "kind": "skjol",
       "title": "Skjal nr. 604 - mál 1: fjárlög 2027",
@@ -648,13 +676,6 @@
     },
     {
       "kind": "skjol",
-      "title": "Skjal nr. 507 - mál 169: meðferð viðtalsbeiðna",
-      "link": "https://www.althingi.is/altext/158/s/507.html?utm_medium=rss",
-      "published": "2026-12-02",
-      "summary": "Svar. Flutningsmaður: fjmrh."
-    },
-    {
-      "kind": "skjol",
       "title": "Skjal nr. 505 - mál 304: nýr talnakvarði í lokanámsmati grunnskóla",
       "link": "https://www.althingi.is/altext/158/s/505.html?utm_medium=rss",
       "published": "2026-12-02",
@@ -680,27 +701,6 @@
       "link": "https://www.althingi.is/altext/158/s/494.html?utm_medium=rss",
       "published": "2026-12-02",
       "summary": "Svar. Flutningsmaður: utanrrh."
-    },
-    {
-      "kind": "skjol",
-      "title": "Skjal nr. 516 - mál 378: skráning barna sem fædd eru erlendis",
-      "link": "https://www.althingi.is/altext/158/s/516.html?utm_medium=rss",
-      "published": "2026-11-30",
-      "summary": "Fsp. til skrifl. svars. Flutningsmaður: KGH"
-    },
-    {
-      "kind": "skjol",
-      "title": "Skjal nr. 515 - mál 377: val í stjórnir ríkisfyrirtækja",
-      "link": "https://www.althingi.is/altext/158/s/515.html?utm_medium=rss",
-      "published": "2026-11-30",
-      "summary": "Fsp. til skrifl. svars. Flutningsmaður: NMG"
-    },
-    {
-      "kind": "skjol",
-      "title": "Skjal nr. 513 - mál 376: skráning slysa",
-      "link": "https://www.althingi.is/altext/158/s/513.html?utm_medium=rss",
-      "published": "2026-11-30",
-      "summary": "Fsp. til munnl. svars. Flutningsmaður: IngD"
     }
   ]
 }
