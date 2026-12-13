@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-12T22:06:32+00:00",
+  "generated_at": "2026-12-13T21:29:50+00:00",
   "lthing": 158,
   "items": [
     {
@@ -1380,6 +1380,13 @@
       "link": "http://www.althingi.is/thingnefndir/dagskra-nefndarfunda/?nfaerslunr=29085",
       "published": "2026-12-11",
       "nefnd": "stjórnskipunar- og eftirlitsnefnd"
+    },
+    {
+      "kind": "nefndarfundur",
+      "title": "fjárlaganefnd — 2026-12-14 kl. 08:30 (Smiðja 1. hæð)",
+      "link": "http://www.althingi.is/thingnefndir/dagskra-nefndarfunda/?nfaerslunr=29099",
+      "published": "2026-12-14",
+      "nefnd": "fjárlaganefnd"
     },
     {
       "kind": "nefndarfundur",
