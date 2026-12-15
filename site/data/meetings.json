@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-13T21:29:50+00:00",
+  "generated_at": "2026-12-15T01:35:23+00:00",
   "lthing": 158,
   "items": [
     {
@@ -1383,7 +1383,7 @@
     },
     {
       "kind": "nefndarfundur",
-      "title": "fjárlaganefnd — 2026-12-14 kl. 08:30 (Smiðja 1. hæð)",
+      "title": "fjárlaganefnd — 2026-12-14 kl. 08:30 (í Smiðju)",
       "link": "http://www.althingi.is/thingnefndir/dagskra-nefndarfunda/?nfaerslunr=29099",
       "published": "2026-12-14",
       "nefnd": "fjárlaganefnd"
@@ -1394,6 +1394,27 @@
       "link": "http://www.althingi.is/thingnefndir/dagskra-nefndarfunda/?nfaerslunr=29096",
       "published": "2026-12-15",
       "nefnd": "fjárlaganefnd"
+    },
+    {
+      "kind": "nefndarfundur",
+      "title": "velferðarnefnd — 2026-12-15 kl. 09:15 (Smiðja)",
+      "link": "http://www.althingi.is/thingnefndir/dagskra-nefndarfunda/?nfaerslunr=29101",
+      "published": "2026-12-15",
+      "nefnd": "velferðarnefnd"
+    },
+    {
+      "kind": "nefndarfundur",
+      "title": "efnahags- og viðskiptanefnd — 2026-12-15 kl. 09:30 (í Smiðju)",
+      "link": "http://www.althingi.is/thingnefndir/dagskra-nefndarfunda/?nfaerslunr=29100",
+      "published": "2026-12-15",
+      "nefnd": "efnahags- og viðskiptanefnd"
+    },
+    {
+      "kind": "nefndarfundur",
+      "title": "atvinnuveganefnd — 2026-12-15 kl. 09:30 (í Smiðju)",
+      "link": "http://www.althingi.is/thingnefndir/dagskra-nefndarfunda/?nfaerslunr=29102",
+      "published": "2026-12-15",
+      "nefnd": "atvinnuveganefnd"
     }
   ]
 }

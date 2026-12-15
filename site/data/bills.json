@@ -1,7 +1,70 @@
 {
-  "generated_at": "2026-12-13T21:29:50+00:00",
+  "generated_at": "2026-12-15T01:35:23+00:00",
   "lthing": 158,
   "items": [
+    {
+      "kind": "skjol",
+      "title": "Skjal nr. 618 - mál 364: breyting á ýmsum lögum vegna sameiningar sýslumannsembætta",
+      "link": "https://www.althingi.is/altext/158/s/618.html?utm_medium=rss",
+      "published": "2026-12-14",
+      "summary": "Breytingartillaga. Flutningsmaður: am"
+    },
+    {
+      "kind": "skjol",
+      "title": "Skjal nr. 617 - mál 364: breyting á ýmsum lögum vegna sameiningar sýslumannsembætta",
+      "link": "https://www.althingi.is/altext/158/s/617.html?utm_medium=rss",
+      "published": "2026-12-14",
+      "summary": "Nefndarálit. Flutningsmaður: am"
+    },
+    {
+      "kind": "skjol",
+      "title": "Skjal nr. 611 - mál 414: þróun raforkuverðs á smásölumarkaði",
+      "link": "https://www.althingi.is/altext/158/s/611.html?utm_medium=rss",
+      "published": "2026-12-14",
+      "summary": "Beiðni um skýrslu. Flutningsmaður: ÞSæm"
+    },
+    {
+      "kind": "skjol",
+      "title": "Skjal nr. 612 - mál 305: mönnunarviðmið og öryggi sjúklinga á bráðalegudeildum",
+      "link": "https://www.althingi.is/altext/158/s/612.html?utm_medium=rss",
+      "published": "2026-12-14",
+      "summary": "Svar. Flutningsmaður: heilbrrh."
+    },
+    {
+      "kind": "skjol",
+      "title": "Skjal nr. 616 - mál 417: kostnaður við eftirlit með hvalveiðum árið 2026",
+      "link": "https://www.althingi.is/altext/158/s/616.html?utm_medium=rss",
+      "published": "2026-12-14",
+      "summary": "Fsp. til skrifl. svars. Flutningsmaður: SER"
+    },
+    {
+      "kind": "skjol",
+      "title": "Skjal nr. 613 - mál 415: ráðstöfun Breiðafjarðarferjunnar Baldurs sumarið 2026",
+      "link": "https://www.althingi.is/altext/158/s/613.html?utm_medium=rss",
+      "published": "2026-12-14",
+      "summary": "Beiðni um skýrslu. Flutningsmaður: SVS"
+    },
+    {
+      "kind": "skjol",
+      "title": "Skjal nr. 615 - mál 416: eftirfylgniskýrsla Ríkisendurskoðunar um Úrvinnslusjóð",
+      "link": "https://www.althingi.is/altext/158/s/615.html?utm_medium=rss",
+      "published": "2026-12-14",
+      "summary": "Álit. Flutningsmaður: se"
+    },
+    {
+      "kind": "skjol",
+      "title": "Skjal nr. 614 - mál 338: framfylgd ályktana Vestnorræna ráðsins árið 2026",
+      "link": "https://www.althingi.is/altext/158/s/614.html?utm_medium=rss",
+      "published": "2026-12-14",
+      "summary": "Nefndarálit. Flutningsmaður: ut"
+    },
+    {
+      "kind": "skjol",
+      "title": "Skjal nr. 610 - mál 363: kílómetragjald af ökutækjum sem koma til landsins með Norrænu",
+      "link": "https://www.althingi.is/altext/158/s/610.html?utm_medium=rss",
+      "published": "2026-12-14",
+      "summary": "Svar. Flutningsmaður: fjmrh."
+    },
     {
       "kind": "skjol",
       "title": "Skjal nr. 598 - mál 334: stuðningsúrræði Menntasjóðs námsmanna",
@@ -606,34 +669,6 @@
     },
     {
       "kind": "skjol",
-      "title": "Skjal nr. 526 - mál 388: starfskjör launafólks og skyldutryggingu lífeyrisréttinda (févíti og tómlæti)",
-      "link": "https://www.althingi.is/altext/158/s/526.html?utm_medium=rss",
-      "published": "2026-12-02",
-      "summary": "Stjórnarfrumvarp. Flutningsmaður: fél.- og húsnrh."
-    },
-    {
-      "kind": "skjol",
-      "title": "Skjal nr. 525 - mál 387: stórþörungarækt í sjó",
-      "link": "https://www.althingi.is/altext/158/s/525.html?utm_medium=rss",
-      "published": "2026-12-02",
-      "summary": "Stjórnarfrumvarp. Flutningsmaður: atvvrh."
-    },
-    {
-      "kind": "skjol",
-      "title": "Skjal nr. 524 - mál 386: bókhald",
-      "link": "https://www.althingi.is/altext/158/s/524.html?utm_medium=rss",
-      "published": "2026-12-02",
-      "summary": "Stjórnarfrumvarp. Flutningsmaður: atvvrh."
-    },
-    {
-      "kind": "skjol",
-      "title": "Skjal nr. 523 - mál 385: lögreglulög (skipulagsbreytingar hjá lögreglu)",
-      "link": "https://www.althingi.is/altext/158/s/523.html?utm_medium=rss",
-      "published": "2026-12-02",
-      "summary": "Stjórnarfrumvarp. Flutningsmaður: dómsmrh."
-    },
-    {
-      "kind": "skjol",
       "title": "Skjal nr. 522 - mál 384: meðferð sakamála (niðurlagning embætta)",
       "link": "https://www.althingi.is/altext/158/s/522.html?utm_medium=rss",
       "published": "2026-12-02",
@@ -666,41 +701,6 @@
       "link": "https://www.althingi.is/altext/158/s/518.html?utm_medium=rss",
       "published": "2026-12-02",
       "summary": "Stjórnarfrumvarp. Flutningsmaður: fjmrh."
-    },
-    {
-      "kind": "skjol",
-      "title": "Skjal nr. 517 - mál 379: viðskiptakerfi ESB með losunarheimildir (ETS2-kerfið)",
-      "link": "https://www.althingi.is/altext/158/s/517.html?utm_medium=rss",
-      "published": "2026-12-02",
-      "summary": "Stjórnarfrumvarp. Flutningsmaður: umhv.- og loftslrh."
-    },
-    {
-      "kind": "skjol",
-      "title": "Skjal nr. 505 - mál 304: nýr talnakvarði í lokanámsmati grunnskóla",
-      "link": "https://www.althingi.is/altext/158/s/505.html?utm_medium=rss",
-      "published": "2026-12-02",
-      "summary": "Svar. Flutningsmaður: mennta- og barnamrh."
-    },
-    {
-      "kind": "skjol",
-      "title": "Skjal nr. 500 - mál 118: auglýsingar",
-      "link": "https://www.althingi.is/altext/158/s/500.html?utm_medium=rss",
-      "published": "2026-12-02",
-      "summary": "Svar. Flutningsmaður: fjmrh."
-    },
-    {
-      "kind": "skjol",
-      "title": "Skjal nr. 498 - mál 306: umferðaröryggi á Kambaskriðum",
-      "link": "https://www.althingi.is/altext/158/s/498.html?utm_medium=rss",
-      "published": "2026-12-02",
-      "summary": "Svar. Flutningsmaður: innvrh."
-    },
-    {
-      "kind": "skjol",
-      "title": "Skjal nr. 494 - mál 310: ofsóknir gegn kristnum mönnum",
-      "link": "https://www.althingi.is/altext/158/s/494.html?utm_medium=rss",
-      "published": "2026-12-02",
-      "summary": "Svar. Flutningsmaður: utanrrh."
     }
   ]
 }
