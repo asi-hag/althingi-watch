@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-15T01:35:44+00:00",
+ "generated_at": "2026-12-16T02:17:57+00:00",
  "orgs": [
   {
    "key": "ASI",
@@ -119,6 +119,28 @@
   "launafolk": "Önnur samtök launafólks"
  },
  "requests": [
+  {
+   "id": "158-389-velferðarnefnd-2026-12-15",
+   "mal": "158-389",
+   "ltg": 158,
+   "mnr": 389,
+   "nefnd": "Velferðarnefnd",
+   "heiti": "almannatryggingar",
+   "beidni_dags": "2026-12-15",
+   "frestur": "2027-01-12",
+   "link": "https://www.althingi.is/thingstorf/thingmalalistar-eftir-thingum/ferill/?ltg=158&mnr=389"
+  },
+  {
+   "id": "158-387-atvinnuveganefnd-2026-12-15",
+   "mal": "158-387",
+   "ltg": 158,
+   "mnr": 387,
+   "nefnd": "Atvinnuveganefnd",
+   "heiti": "stórþörungarækt í sjó",
+   "beidni_dags": "2026-12-15",
+   "frestur": "2027-01-12",
+   "link": "https://www.althingi.is/thingstorf/thingmalalistar-eftir-thingum/ferill/?ltg=158&mnr=387"
+  },
   {
    "id": "158-36-allsherjar- og menntamálanefnd-2026-11-26",
    "mal": "158-36",
@@ -3058,7 +3080,7 @@
    "skiladi": []
   },
   "158-36": {
-   "fetched_at": "2026-12-15T01:35:25+00:00",
+   "fetched_at": "2026-12-16T02:17:35+00:00",
    "vidtakendur": [
     "Jafnréttisstofa",
     "Lögmannafélag Íslands",
@@ -3198,7 +3220,7 @@
    "skiladi": []
   },
   "158-295": {
-   "fetched_at": "2026-12-15T01:35:30+00:00",
+   "fetched_at": "2026-12-16T02:17:41+00:00",
    "vidtakendur": [
     "AMSIS",
     "Barnaheill",
@@ -4015,7 +4037,7 @@
    ]
   },
   "158-294": {
-   "fetched_at": "2026-12-15T01:35:30+00:00",
+   "fetched_at": "2026-12-16T02:17:42+00:00",
    "vidtakendur": [
     "Almannavarnanefnd höfuðborgarsvæðisins",
     "Barnaheill",
@@ -4405,7 +4427,7 @@
    ]
   },
   "158-293": {
-   "fetched_at": "2026-12-15T01:35:31+00:00",
+   "fetched_at": "2026-12-16T02:17:43+00:00",
    "vidtakendur": [
     "Byggðastofnun",
     "Kauphöll Íslands hf.",
@@ -4437,7 +4459,7 @@
    "skiladi": []
   },
   "158-292": {
-   "fetched_at": "2026-12-15T01:35:32+00:00",
+   "fetched_at": "2026-12-16T02:17:44+00:00",
    "vidtakendur": [
     "Alþýðusamband Íslands (ASÍ)",
     "BMH ehf.",
@@ -4542,7 +4564,7 @@
    ]
   },
   "158-291": {
-   "fetched_at": "2026-12-15T01:35:33+00:00",
+   "fetched_at": "2026-12-16T02:17:45+00:00",
    "vidtakendur": [
     "Diabetes Íslands",
     "Einstök börn, foreldrafélag",
@@ -4654,7 +4676,7 @@
    ]
   },
   "158-290": {
-   "fetched_at": "2026-12-15T01:35:34+00:00",
+   "fetched_at": "2026-12-16T02:17:46+00:00",
    "vidtakendur": [
     "Embætti landlæknis",
     "Félag heyrnarlausra",
@@ -4797,6 +4819,12 @@
      "tegund": "minnisblað",
      "dags": "2026-12-14",
      "link": "http://www.althingi.is/altext/erindi/158/158-1488.pdf"
+    },
+    {
+     "sendandi": "Sóttvarnalæknir",
+     "tegund": "umsögn",
+     "dags": "2026-12-05",
+     "link": "http://www.althingi.is/altext/erindi/158/158-1493.pdf"
     }
    ],
    "heimild": "xml",
@@ -4812,7 +4840,7 @@
    ]
   },
   "158-284": {
-   "fetched_at": "2026-12-15T01:35:37+00:00",
+   "fetched_at": "2026-12-16T02:17:49+00:00",
    "vidtakendur": [
     "Félag atvinnurekenda",
     "Félag íslenskra bifreiðaeigenda",
@@ -4901,7 +4929,7 @@
    ]
   },
   "158-283": {
-   "fetched_at": "2026-12-15T01:35:38+00:00",
+   "fetched_at": "2026-12-16T02:17:50+00:00",
    "vidtakendur": [
     "HS Orka hf.",
     "HS Veitur hf.",
@@ -5006,7 +5034,7 @@
    ]
   },
   "158-282": {
-   "fetched_at": "2026-12-15T01:35:39+00:00",
+   "fetched_at": "2026-12-16T02:17:51+00:00",
    "vidtakendur": [
     "Héraðssaksóknari",
     "Kvenréttindafélag Íslands",
@@ -5153,7 +5181,7 @@
    "skiladi": []
   },
   "158-281": {
-   "fetched_at": "2026-12-15T01:35:41+00:00",
+   "fetched_at": "2026-12-16T02:17:52+00:00",
    "vidtakendur": [
     "Fjarskiptastofa",
     "Fjölmiðlanefnd",
@@ -5272,7 +5300,7 @@
    ]
   },
   "158-258": {
-   "fetched_at": "2026-12-15T01:35:41+00:00",
+   "fetched_at": "2026-12-16T02:17:53+00:00",
    "vidtakendur": [
     "Dýraverndarsamband Íslands",
     "Fuglavernd",
@@ -6783,7 +6811,7 @@
    ]
   },
   "158-198": {
-   "fetched_at": "2026-12-15T01:35:43+00:00",
+   "fetched_at": "2026-12-16T02:17:54+00:00",
    "vidtakendur": [
     "Árvakur hf",
     "Birtingur útgáfufélag ehf.",
@@ -8060,7 +8088,7 @@
    ]
   },
   "158-12": {
-   "fetched_at": "2026-12-15T01:35:43+00:00",
+   "fetched_at": "2026-12-16T02:17:55+00:00",
    "vidtakendur": [
     "Félag framhaldsskólakennara",
     "Fjölbrautaskóli Suðurlands",
@@ -9638,7 +9666,7 @@
    ]
   },
   "158-313": {
-   "fetched_at": "2026-12-15T01:35:29+00:00",
+   "fetched_at": "2026-12-16T02:17:40+00:00",
    "vidtakendur": [
     "Akureyrarbær",
     "Alþýðusamband Íslands (ASÍ)",
@@ -10092,7 +10120,7 @@
    ]
   },
   "158-286": {
-   "fetched_at": "2026-12-15T01:35:35+00:00",
+   "fetched_at": "2026-12-16T02:17:47+00:00",
    "vidtakendur": [
     "Akureyrarbær",
     "Alþýðusamband Íslands (ASÍ)",
@@ -10327,7 +10355,7 @@
    ]
   },
   "158-285": {
-   "fetched_at": "2026-12-15T01:35:35+00:00",
+   "fetched_at": "2026-12-16T02:17:48+00:00",
    "vidtakendur": [
     "Akureyrarbær",
     "Árneshreppur",
@@ -10504,7 +10532,7 @@
    "skiladi": []
   },
   "158-314": {
-   "fetched_at": "2026-12-15T01:35:28+00:00",
+   "fetched_at": "2026-12-16T02:17:39+00:00",
    "vidtakendur": [
     "Árvakur hf",
     "Blaðamannafélag Íslands",
@@ -10599,6 +10627,12 @@
      "tegund": "umsögn",
      "dags": "2026-12-06",
      "link": "http://www.althingi.is/altext/erindi/158/158-1446.pdf"
+    },
+    {
+     "sendandi": "Bændasamtök Íslands",
+     "tegund": "umsögn",
+     "dags": "2026-12-15",
+     "link": "http://www.althingi.is/altext/erindi/158/158-1492.pdf"
     }
    ],
    "heimild": "xml",
@@ -10613,7 +10647,7 @@
    ]
   },
   "158-329": {
-   "fetched_at": "2026-12-15T01:35:26+00:00",
+   "fetched_at": "2026-12-16T02:17:37+00:00",
    "vidtakendur": [
     "Bændasamtök Íslands",
     "Deloitte ehf.",
@@ -10716,7 +10750,7 @@
    ]
   },
   "158-328": {
-   "fetched_at": "2026-12-15T01:35:27+00:00",
+   "fetched_at": "2026-12-16T02:17:38+00:00",
    "vidtakendur": [
     "Bláskógabyggð",
     "Bændasamtök Íslands",
@@ -11264,7 +11298,7 @@
    ]
   },
   "158-340": {
-   "fetched_at": "2026-12-15T01:35:25+00:00",
+   "fetched_at": "2026-12-16T02:17:36+00:00",
    "vidtakendur": [
     "Embætti landlæknis",
     "Fjarskiptastofa",
@@ -11352,7 +11386,7 @@
    ]
   },
   "158-364": {
-   "fetched_at": "2026-12-15T01:35:24+00:00",
+   "fetched_at": "2026-12-16T02:17:33+00:00",
    "vidtakendur": [
     "BSRB",
     "Byggðastofnun",
@@ -11421,6 +11455,91 @@
     "BSRB",
     "SA",
     "VI"
+   ],
+   "skiladi": []
+  },
+  "158-389": {
+   "fetched_at": "2026-12-16T02:17:31+00:00",
+   "vidtakendur": [
+    "BHM",
+    "BSRB",
+    "Byr - samtök starfsendurhæfingastöðva",
+    "Einhverfusamtökin",
+    "Félag íslenskra hjúkrunarfræðinga",
+    "Félag sjúkraþjálfara",
+    "Félagsráðgjafafélag Íslands",
+    "Geðhjálp",
+    "Heilsugæsla höfuðborgarsvæðisins",
+    "Hugarafl",
+    "Iðjuþjálfafélag Íslands",
+    "Landssamband eldri borgara",
+    "Alþýðusamband Íslands (ASÍ)",
+    "Landssamtökin Þroskahjálp",
+    "ÖBÍ réttindasamtök",
+    "Persónuvernd",
+    "Reykjavíkurborg",
+    "Samband íslenskra sveitarfélaga",
+    "Samtök atvinnulífsins",
+    "Sálfræðingafélag Íslands",
+    "Sjálfsbjörg - landssamband hreyfihamlaðra",
+    "Sjúkratryggingar Íslands",
+    "Starfsendurhæfing Vesturlands",
+    "Stendur starfsendurhæfing",
+    "Tryggingastofnun ríkisins",
+    "Vinnumálastofnun",
+    "Virk Starfsendurhæfingarsjóður",
+    "velferðarnefnd"
+   ],
+   "erindi": [],
+   "heimild": "xml",
+   "villa": "",
+   "beidni_til": [
+    "ASI",
+    "BHM",
+    "BSRB",
+    "SA"
+   ],
+   "skiladi": []
+  },
+  "158-387": {
+   "fetched_at": "2026-12-16T02:17:32+00:00",
+   "vidtakendur": [
+    "Bændasamtök Íslands",
+    "Fjórðungssamband Vestfirðinga",
+    "Fuglavernd",
+    "Hafnasamband Íslands",
+    "Háskólasetur Vestfjarða ses",
+    "Háskóli Íslands",
+    "Háskólinn á Akureyri",
+    "Húnaþing vestra",
+    "Húsnæðis-, mannvirkja- og skipulagsstofnun",
+    "Landhelgisgæsla Íslands",
+    "Landssamband smábátaeigenda",
+    "Landssamband veiðifélaga",
+    "Breiðafjarðarnefnd",
+    "Landvernd",
+    "Umhverfis- og orkustofnun",
+    "Matís ohf.",
+    "NASF, Verndarsjóður villtra laxastofna",
+    "Náttúruverndarsamtök Íslands",
+    "Náttúruverndarstofnun",
+    "Persónuvernd",
+    "Samband íslenskra sveitarfélaga",
+    "Samtök atvinnulífsins",
+    "Samtök fyrirtækja í sjávarútvegi",
+    "Samtök iðnaðarins",
+    "Samtök sjávarútvegssveitarfélaga",
+    "Samtök sveitarfélaga á Norðurlandi vestra",
+    "Stofnun atvinnuveganna",
+    "atvinnuveganefnd"
+   ],
+   "erindi": [],
+   "heimild": "xml",
+   "villa": "",
+   "beidni_til": [
+    "SA",
+    "SFS",
+    "SI"
    ],
    "skiladi": []
   }
