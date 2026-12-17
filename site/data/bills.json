@@ -1,7 +1,42 @@
 {
-  "generated_at": "2026-12-16T17:12:06+00:00",
+  "generated_at": "2026-12-17T12:59:08+00:00",
   "lthing": 158,
   "items": [
+    {
+      "kind": "skjol",
+      "title": "Skjal nr. 642 - mál 329: skattar og gjöld (tekjuskattur, tollar o.fl.)",
+      "link": "https://www.althingi.is/altext/158/s/642.html?utm_medium=rss",
+      "published": "2026-12-17",
+      "summary": "Nefndarálit með breytingatillögu. Flutningsmaður: ev"
+    },
+    {
+      "kind": "skjol",
+      "title": "Skjal nr. 641 - mál 421: biðlistar eftir skurðaðgerðum",
+      "link": "https://www.althingi.is/altext/158/s/641.html?utm_medium=rss",
+      "published": "2026-12-16",
+      "summary": "Beiðni um skýrslu. Flutningsmaður: DME"
+    },
+    {
+      "kind": "skjol",
+      "title": "Skjal nr. 640 - mál 399: þjónusta sérfræðilækna á landsbyggðinni",
+      "link": "https://www.althingi.is/altext/158/s/640.html?utm_medium=rss",
+      "published": "2026-12-16",
+      "summary": "Svar. Flutningsmaður: heilbrrh."
+    },
+    {
+      "kind": "skjol",
+      "title": "Skjal nr. 638 - mál 356: skráning barnaverndarmála og samþætt þjónusta í þágu farsældar barna",
+      "link": "https://www.althingi.is/altext/158/s/638.html?utm_medium=rss",
+      "published": "2026-12-16",
+      "summary": "Svar. Flutningsmaður: mennta- og barnamrh."
+    },
+    {
+      "kind": "skjol",
+      "title": "Skjal nr. 639 - mál 420: framkvæmd þjóðaröryggisstefnu fyrir Ísland á árinu 2025",
+      "link": "https://www.althingi.is/altext/158/s/639.html?utm_medium=rss",
+      "published": "2026-12-16",
+      "summary": "Skýrsla rh. (frumskjal). Flutningsmaður: forsrh."
+    },
     {
       "kind": "skjol",
       "title": "Skjal nr. 637 - mál 419: kostnaður ríkisins vegna aðgerða áhafnar Bandero gegn hvalveiðum",
@@ -666,41 +701,6 @@
       "link": "https://www.althingi.is/altext/158/s/550.html?utm_medium=rss",
       "published": "2026-12-03",
       "summary": "Þáltill.. Flutningsmaður: KÞS"
-    },
-    {
-      "kind": "skjol",
-      "title": "Skjal nr. 548 - mál 398: ferðakostnaður vegna tannréttinga barna",
-      "link": "https://www.althingi.is/altext/158/s/548.html?utm_medium=rss",
-      "published": "2026-12-03",
-      "summary": "Fsp. til skrifl. svars. Flutningsmaður: MRK"
-    },
-    {
-      "kind": "skjol",
-      "title": "Skjal nr. 549 - mál 399: þjónusta sérfræðilækna á landsbyggðinni",
-      "link": "https://www.althingi.is/altext/158/s/549.html?utm_medium=rss",
-      "published": "2026-12-03",
-      "summary": "Fsp. til skrifl. svars. Flutningsmaður: MRK"
-    },
-    {
-      "kind": "skjol",
-      "title": "Skjal nr. 547 - mál 397: ferðakostnaður vegna meðgöngu",
-      "link": "https://www.althingi.is/altext/158/s/547.html?utm_medium=rss",
-      "published": "2026-12-03",
-      "summary": "Fsp. til skrifl. svars. Flutningsmaður: MRK"
-    },
-    {
-      "kind": "skjol",
-      "title": "Skjal nr. 491 - mál 211: samrunatilkynningar til Samkeppniseftirlitsins",
-      "link": "https://www.althingi.is/altext/158/s/491.html?utm_medium=rss",
-      "published": "2026-12-03",
-      "summary": "Svar. Flutningsmaður: atvvrh."
-    },
-    {
-      "kind": "skjol",
-      "title": "Skjal nr. 532 - mál 261: mótefnagjöf gegn RS-veiru",
-      "link": "https://www.althingi.is/altext/158/s/532.html?utm_medium=rss",
-      "published": "2026-12-03",
-      "summary": "Svar. Flutningsmaður: heilbrrh."
     }
   ]
 }
