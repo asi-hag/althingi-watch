@@ -1,7 +1,28 @@
 {
-  "generated_at": "2026-12-17T12:59:08+00:00",
+  "generated_at": "2026-12-18T12:41:27+00:00",
   "lthing": 158,
   "items": [
+    {
+      "kind": "skjol",
+      "title": "Skjal nr. 645 - mál 361: lokun prófstöðvar ökuprófa á Hvolsvelli",
+      "link": "https://www.althingi.is/altext/158/s/645.html?utm_medium=rss",
+      "published": "2026-12-18",
+      "summary": "Svar. Flutningsmaður: innvrh."
+    },
+    {
+      "kind": "skjol",
+      "title": "Skjal nr. 643 - mál 358: umsóknir um sjúkra- og endurhæfingargreiðslur og örorkulífeyri",
+      "link": "https://www.althingi.is/altext/158/s/643.html?utm_medium=rss",
+      "published": "2026-12-18",
+      "summary": "Svar. Flutningsmaður: fél.- og húsnrh."
+    },
+    {
+      "kind": "skjol",
+      "title": "Skjal nr. 644 - mál 262: laun, kostnaður og önnur starfskjör ráðherra",
+      "link": "https://www.althingi.is/altext/158/s/644.html?utm_medium=rss",
+      "published": "2026-12-17",
+      "summary": "Svar. Flutningsmaður: forsrh."
+    },
     {
       "kind": "skjol",
       "title": "Skjal nr. 642 - mál 329: skattar og gjöld (tekjuskattur, tollar o.fl.)",
@@ -680,27 +701,6 @@
       "link": "https://www.althingi.is/altext/158/s/499.html?utm_medium=rss",
       "published": "2026-12-03",
       "summary": "Svar. Flutningsmaður: innvrh."
-    },
-    {
-      "kind": "skjol",
-      "title": "Skjal nr. 553 - mál 156: Byggðastofnun (lagfæringar)",
-      "link": "https://www.althingi.is/altext/158/s/553.html?utm_medium=rss",
-      "published": "2026-12-03",
-      "summary": "Nefndarálit með breytingatillögu. Flutningsmaður: us"
-    },
-    {
-      "kind": "skjol",
-      "title": "Skjal nr. 551 - mál 100: stjórnsýslulög (ráðgefandi álit EFTA-dómstólsins)",
-      "link": "https://www.althingi.is/altext/158/s/551.html?utm_medium=rss",
-      "published": "2026-12-03",
-      "summary": "Nefndarálit með breytingatillögu. Flutningsmaður: se"
-    },
-    {
-      "kind": "skjol",
-      "title": "Skjal nr. 550 - mál 400: aðgerðir til að draga úr hættu vegna notkunar lyfja sem geta valdið ávana",
-      "link": "https://www.althingi.is/altext/158/s/550.html?utm_medium=rss",
-      "published": "2026-12-03",
-      "summary": "Þáltill.. Flutningsmaður: KÞS"
     }
   ]
 }
