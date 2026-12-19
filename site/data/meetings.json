@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18T12:41:27+00:00",
+  "generated_at": "2026-12-19T12:00:11+00:00",
   "lthing": 158,
   "items": [
     {
@@ -1422,6 +1422,20 @@
       "link": "http://www.althingi.is/thingnefndir/dagskra-nefndarfunda/?nfaerslunr=29103",
       "published": "2026-12-17",
       "nefnd": "efnahags- og viðskiptanefnd"
+    },
+    {
+      "kind": "nefndarfundur",
+      "title": "fjárlaganefnd — 2026-12-18 kl. 15:00 (í Færeyska herberginu í Skála)",
+      "link": "http://www.althingi.is/thingnefndir/dagskra-nefndarfunda/?nfaerslunr=29106",
+      "published": "2026-12-18",
+      "nefnd": "fjárlaganefnd"
+    },
+    {
+      "kind": "nefndarfundur",
+      "title": "atvinnuveganefnd — 2026-12-19 (Smiðja 1. hæð)",
+      "link": "http://www.althingi.is/thingnefndir/dagskra-nefndarfunda/?nfaerslunr=29108",
+      "published": "2026-12-19",
+      "nefnd": "atvinnuveganefnd"
     }
   ]
 }
