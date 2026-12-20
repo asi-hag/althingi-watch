@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-19T12:00:11+00:00",
+  "generated_at": "2026-12-20T12:10:18+00:00",
   "lthing": 158,
   "items": [
     {
@@ -1432,10 +1432,17 @@
     },
     {
       "kind": "nefndarfundur",
-      "title": "atvinnuveganefnd — 2026-12-19 (Smiðja 1. hæð)",
+      "title": "atvinnuveganefnd — 2026-12-19 (í fundarherbergi forsætinefndar)",
       "link": "http://www.althingi.is/thingnefndir/dagskra-nefndarfunda/?nfaerslunr=29108",
       "published": "2026-12-19",
       "nefnd": "atvinnuveganefnd"
+    },
+    {
+      "kind": "nefndarfundur",
+      "title": "fjárlaganefnd — 2026-12-21 kl. 09:30 (Smiðja 1. hæð)",
+      "link": "http://www.althingi.is/thingnefndir/dagskra-nefndarfunda/?nfaerslunr=29110",
+      "published": "2026-12-21",
+      "nefnd": "fjárlaganefnd"
     }
   ]
 }

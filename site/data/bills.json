@@ -1,7 +1,28 @@
 {
-  "generated_at": "2026-12-19T12:00:11+00:00",
+  "generated_at": "2026-12-20T12:10:18+00:00",
   "lthing": 158,
   "items": [
+    {
+      "kind": "skjol",
+      "title": "Skjal nr. 661 - mál 328: náttúru- og innviðagjald",
+      "link": "https://www.althingi.is/altext/158/s/661.html?utm_medium=rss",
+      "published": "2026-12-19",
+      "summary": "Framhaldsnefndarálit með breytingatillögu. Flutningsmaður: av"
+    },
+    {
+      "kind": "skjol",
+      "title": "Skjal nr. 656 - mál 2: breyting á ýmsum lögum vegna fjárlaga 2027",
+      "link": "https://www.althingi.is/altext/158/s/656.html?utm_medium=rss",
+      "published": "2026-12-19",
+      "summary": "Frumvarp eftir aðra umræðu. Flutningsmaður: fjmrh."
+    },
+    {
+      "kind": "skjol",
+      "title": "Skjal nr. 655 - mál 402: fjáraukalög 2026",
+      "link": "https://www.althingi.is/altext/158/s/655.html?utm_medium=rss",
+      "published": "2026-12-19",
+      "summary": "Nefndarálit. Flutningsmaður: fl"
+    },
     {
       "kind": "skjol",
       "title": "Skjal nr. 654 - mál 402: fjáraukalög 2026",
@@ -680,27 +701,6 @@
       "link": "https://www.althingi.is/altext/158/s/559.html?utm_medium=rss",
       "published": "2026-12-04",
       "summary": "Fsp. til skrifl. svars. Flutningsmaður: SÖH"
-    },
-    {
-      "kind": "skjol",
-      "title": "Skjal nr. 558 - mál 332: staðfesting ákvarðana sameiginlegu EES-nefndarinnar um breytingu á XXII. og IX. viðauka og um breytingu á bókun 26 um valdsvið o.fl. (félagaréttur, fjármálaþjónusta o.fl.)",
-      "link": "https://www.althingi.is/altext/158/s/558.html?utm_medium=rss",
-      "published": "2026-12-04",
-      "summary": "Nefndarálit. Flutningsmaður: ut"
-    },
-    {
-      "kind": "skjol",
-      "title": "Skjal nr. 555 - mál 132: landsáætlun vegna sjaldgæfra sjúkdóma fyrir árin 2027--2031",
-      "link": "https://www.althingi.is/altext/158/s/555.html?utm_medium=rss",
-      "published": "2026-12-04",
-      "summary": "Nefndarálit. Flutningsmaður: vf"
-    },
-    {
-      "kind": "skjol",
-      "title": "Skjal nr. 557 - mál 205: almannatryggingar (eingreiðsla og orlofs- og desemberuppbót)",
-      "link": "https://www.althingi.is/altext/158/s/557.html?utm_medium=rss",
-      "published": "2026-12-04",
-      "summary": "Nefndarálit með breytingatillögu. Flutningsmaður: vf"
     }
   ]
 }
