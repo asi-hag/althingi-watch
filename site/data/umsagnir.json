@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-20T12:10:42+00:00",
+ "generated_at": "2026-12-21T15:13:15+00:00",
  "orgs": [
   {
    "key": "ASI",
@@ -140,6 +140,28 @@
    "beidni_dags": "2026-12-15",
    "frestur": "2027-01-12",
    "link": "https://www.althingi.is/thingstorf/thingmalalistar-eftir-thingum/ferill/?ltg=158&mnr=387"
+  },
+  {
+   "id": "158-391-allsherjar- og menntamálanefnd-2026-12-21",
+   "mal": "158-391",
+   "ltg": 158,
+   "mnr": 391,
+   "nefnd": "Allsherjar- og menntamálanefnd",
+   "heiti": "framhaldsskólar",
+   "beidni_dags": "2026-12-21",
+   "frestur": "2027-01-11",
+   "link": "https://www.althingi.is/thingstorf/thingmalalistar-eftir-thingum/ferill/?ltg=158&mnr=391"
+  },
+  {
+   "id": "158-367-efnahags- og viðskiptanefnd-2026-12-21",
+   "mal": "158-367",
+   "ltg": 158,
+   "mnr": 367,
+   "nefnd": "Efnahags- og viðskiptanefnd",
+   "heiti": "réttindi og skyldur starfsmanna ríkisins",
+   "beidni_dags": "2026-12-21",
+   "frestur": "2027-01-11",
+   "link": "https://www.althingi.is/thingstorf/thingmalalistar-eftir-thingum/ferill/?ltg=158&mnr=367"
   },
   {
    "id": "158-36-allsherjar- og menntamálanefnd-2026-11-26",
@@ -3080,7 +3102,7 @@
    "skiladi": []
   },
   "158-36": {
-   "fetched_at": "2026-12-20T12:10:22+00:00",
+   "fetched_at": "2026-12-21T15:13:03+00:00",
    "vidtakendur": [
     "Jafnréttisstofa",
     "Lögmannafélag Íslands",
@@ -3220,7 +3242,7 @@
    "skiladi": []
   },
   "158-295": {
-   "fetched_at": "2026-12-20T12:10:29+00:00",
+   "fetched_at": "2026-12-21T15:13:09+00:00",
    "vidtakendur": [
     "AMSIS",
     "Barnaheill",
@@ -4030,6 +4052,12 @@
      "tegund": "umsögn",
      "dags": "2026-12-18",
      "link": "http://www.althingi.is/altext/erindi/158/158-1521.pdf"
+    },
+    {
+     "sendandi": "Dariia Mysiura",
+     "tegund": "umsögn",
+     "dags": "2026-12-21",
+     "link": "http://www.althingi.is/altext/erindi/158/158-1532.pdf"
     }
    ],
    "heimild": "xml",
@@ -4049,7 +4077,7 @@
    ]
   },
   "158-294": {
-   "fetched_at": "2026-12-20T12:10:30+00:00",
+   "fetched_at": "2026-12-21T15:13:10+00:00",
    "vidtakendur": [
     "Almannavarnanefnd höfuðborgarsvæðisins",
     "Barnaheill",
@@ -4576,7 +4604,7 @@
    ]
   },
   "158-291": {
-   "fetched_at": "2026-12-20T12:10:34+00:00",
+   "fetched_at": "2026-12-21T15:13:11+00:00",
    "vidtakendur": [
     "Diabetes Íslands",
     "Einstök börn, foreldrafélag",
@@ -4694,7 +4722,7 @@
    ]
   },
   "158-290": {
-   "fetched_at": "2026-12-20T12:10:35+00:00",
+   "fetched_at": "2026-12-21T15:13:12+00:00",
    "vidtakendur": [
     "Embætti landlæknis",
     "Félag heyrnarlausra",
@@ -9690,7 +9718,7 @@
    ]
   },
   "158-313": {
-   "fetched_at": "2026-12-20T12:10:27+00:00",
+   "fetched_at": "2026-12-21T15:13:08+00:00",
    "vidtakendur": [
     "Akureyrarbær",
     "Alþýðusamband Íslands (ASÍ)",
@@ -10144,7 +10172,7 @@
    ]
   },
   "158-286": {
-   "fetched_at": "2026-12-20T12:10:36+00:00",
+   "fetched_at": "2026-12-21T15:13:13+00:00",
    "vidtakendur": [
     "Akureyrarbær",
     "Alþýðusamband Íslands (ASÍ)",
@@ -10677,7 +10705,7 @@
    ]
   },
   "158-329": {
-   "fetched_at": "2026-12-20T12:10:24+00:00",
+   "fetched_at": "2026-12-21T15:13:06+00:00",
    "vidtakendur": [
     "Bændasamtök Íslands",
     "Deloitte ehf.",
@@ -10780,7 +10808,7 @@
    ]
   },
   "158-328": {
-   "fetched_at": "2026-12-20T12:10:26+00:00",
+   "fetched_at": "2026-12-21T15:13:07+00:00",
    "vidtakendur": [
     "Bláskógabyggð",
     "Bændasamtök Íslands",
@@ -11328,7 +11356,7 @@
    ]
   },
   "158-340": {
-   "fetched_at": "2026-12-20T12:10:23+00:00",
+   "fetched_at": "2026-12-21T15:13:05+00:00",
    "vidtakendur": [
     "Embætti landlæknis",
     "Fjarskiptastofa",
@@ -11416,7 +11444,7 @@
    ]
   },
   "158-364": {
-   "fetched_at": "2026-12-20T12:10:21+00:00",
+   "fetched_at": "2026-12-21T15:13:03+00:00",
    "vidtakendur": [
     "BSRB",
     "Byggðastofnun",
@@ -11489,7 +11517,7 @@
    "skiladi": []
   },
   "158-389": {
-   "fetched_at": "2026-12-20T12:10:19+00:00",
+   "fetched_at": "2026-12-21T15:13:00+00:00",
    "vidtakendur": [
     "BHM",
     "BSRB",
@@ -11537,7 +11565,7 @@
    "skiladi": []
   },
   "158-387": {
-   "fetched_at": "2026-12-20T12:10:20+00:00",
+   "fetched_at": "2026-12-21T15:13:01+00:00",
    "vidtakendur": [
     "Bændasamtök Íslands",
     "Fjórðungssamband Vestfirðinga",
@@ -11582,6 +11610,105 @@
     "SA",
     "SFS",
     "SI"
+   ],
+   "skiladi": []
+  },
+  "158-391": {
+   "fetched_at": "2026-12-21T15:12:59+00:00",
+   "vidtakendur": [
+    "Barnaheill",
+    "Félag framhaldsskólakennara",
+    "Félag náms- og starfsráðgjafa",
+    "Félagsráðgjafafélag Íslands",
+    "Fræðslumiðstöð atvinnulífsins ehf",
+    "Grunnur - félag forstöðumanna skólaskrifstofa",
+    "Háskóli Íslands - Menntavísindasvið",
+    "Háskólinn á Akureyri",
+    "Heimili og skóli",
+    "Kennarasamband Íslands",
+    "Landssamband ungmennafélaga",
+    "Landssamtökin Þroskahjálp",
+    "Alþýðusamband Íslands (ASÍ)",
+    "Miðstöð menntunar og skólaþjónustu",
+    "ÖBÍ réttindasamtök",
+    "Móðurmál - samtök um tvítyngi",
+    "Samband íslenskra framhaldsskólanema",
+    "Samband íslenskra sveitarfélaga",
+    "Samtök atvinnulífsins",
+    "Samtök áhugafólks um skólaþróun",
+    "Samtök iðnaðarins",
+    "Samtök menntatæknifyrirtækja",
+    "Samtök sjálfstæðra skóla",
+    "Skólastjórafélag Íslands",
+    "Umboðsmaður barna",
+    "Ungmennafélag Íslands",
+    "Ungmennaráð Samfés",
+    "Viðskiptaráð Íslands",
+    "allsherjar- og menntamálanefnd"
+   ],
+   "erindi": [],
+   "heimild": "xml",
+   "villa": "",
+   "beidni_til": [
+    "ASI",
+    "KI",
+    "SA",
+    "SI",
+    "VI"
+   ],
+   "skiladi": []
+  },
+  "158-367": {
+   "fetched_at": "2026-12-21T15:13:02+00:00",
+   "vidtakendur": [
+    "BHM",
+    "BSRB",
+    "Félag atvinnurekenda",
+    "Félag forstöðumanna ríkisstofnana",
+    "Félag háskólamenntaðra starfsmanna Stjórnarráðsins",
+    "Félag íslenskra hjúkrunarfræðinga",
+    "Félagsráðgjafafélag Íslands",
+    "Háskóli Íslands",
+    "Iðjuþjálfafélag Íslands",
+    "Kennarasamband Íslands",
+    "Kjölur stéttarfélag starfsmanna í almannaþjónustu",
+    "Landspítali",
+    "Alþýðusamband Íslands (ASÍ)",
+    "Landssamband lögreglumanna",
+    "ÖBÍ réttindasamtök",
+    "Landssamband slökkviliðs- og sjúkraflutningamanna",
+    "Læknafélag Íslands",
+    "Mannauður, félag mannauðsstjóra",
+    "Samband íslenskra sveitarfélaga",
+    "Sameyki",
+    "Samtök atvinnulífsins",
+    "Sjúkraliðafélag Íslands",
+    "Starfsmannafélag Hafnarfjarðar",
+    "Starfsmannafélag Kópavogs",
+    "Stéttarfélag lögfræðinga",
+    "Viðskiptaráð Íslands",
+    "Viska, Stéttarfélag sérfræðinga",
+    "Þroskaþjálfafélag Íslands",
+    "efnahags- og viðskiptanefnd"
+   ],
+   "erindi": [
+    {
+     "sendandi": "Félag kennara í rafiðngreinum (FKR)",
+     "tegund": "umsögn",
+     "dags": "2026-12-16",
+     "link": "http://www.althingi.is/altext/erindi/158/158-1497.pdf"
+    }
+   ],
+   "heimild": "xml",
+   "villa": "",
+   "beidni_til": [
+    "ASI",
+    "BHM",
+    "BSRB",
+    "FA",
+    "KI",
+    "SA",
+    "VI"
    ],
    "skiladi": []
   }
