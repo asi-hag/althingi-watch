@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-21T15:13:15+00:00",
+ "generated_at": "2026-12-22T13:57:50+00:00",
  "orgs": [
   {
    "key": "ASI",
@@ -3102,7 +3102,7 @@
    "skiladi": []
   },
   "158-36": {
-   "fetched_at": "2026-12-21T15:13:03+00:00",
+   "fetched_at": "2026-12-22T13:57:37+00:00",
    "vidtakendur": [
     "Jafnréttisstofa",
     "Lögmannafélag Íslands",
@@ -3242,7 +3242,7 @@
    "skiladi": []
   },
   "158-295": {
-   "fetched_at": "2026-12-21T15:13:09+00:00",
+   "fetched_at": "2026-12-22T13:57:43+00:00",
    "vidtakendur": [
     "AMSIS",
     "Barnaheill",
@@ -4077,7 +4077,7 @@
    ]
   },
   "158-294": {
-   "fetched_at": "2026-12-21T15:13:10+00:00",
+   "fetched_at": "2026-12-22T13:57:45+00:00",
    "vidtakendur": [
     "Almannavarnanefnd höfuðborgarsvæðisins",
     "Barnaheill",
@@ -4604,7 +4604,7 @@
    ]
   },
   "158-291": {
-   "fetched_at": "2026-12-21T15:13:11+00:00",
+   "fetched_at": "2026-12-22T13:57:46+00:00",
    "vidtakendur": [
     "Diabetes Íslands",
     "Einstök börn, foreldrafélag",
@@ -4722,7 +4722,7 @@
    ]
   },
   "158-290": {
-   "fetched_at": "2026-12-21T15:13:12+00:00",
+   "fetched_at": "2026-12-22T13:57:47+00:00",
    "vidtakendur": [
     "Embætti landlæknis",
     "Félag heyrnarlausra",
@@ -4871,6 +4871,12 @@
      "tegund": "umsögn",
      "dags": "2026-12-05",
      "link": "http://www.althingi.is/altext/erindi/158/158-1493.pdf"
+    },
+    {
+     "sendandi": "Samkeppniseftirlitið",
+     "tegund": "umsögn",
+     "dags": "2026-12-21",
+     "link": "http://www.althingi.is/altext/erindi/158/158-1534.pdf"
     }
    ],
    "heimild": "xml",
@@ -9718,7 +9724,7 @@
    ]
   },
   "158-313": {
-   "fetched_at": "2026-12-21T15:13:08+00:00",
+   "fetched_at": "2026-12-22T13:57:42+00:00",
    "vidtakendur": [
     "Akureyrarbær",
     "Alþýðusamband Íslands (ASÍ)",
@@ -10172,7 +10178,7 @@
    ]
   },
   "158-286": {
-   "fetched_at": "2026-12-21T15:13:13+00:00",
+   "fetched_at": "2026-12-22T13:57:48+00:00",
    "vidtakendur": [
     "Akureyrarbær",
     "Alþýðusamband Íslands (ASÍ)",
@@ -10705,7 +10711,7 @@
    ]
   },
   "158-329": {
-   "fetched_at": "2026-12-21T15:13:06+00:00",
+   "fetched_at": "2026-12-22T13:57:39+00:00",
    "vidtakendur": [
     "Bændasamtök Íslands",
     "Deloitte ehf.",
@@ -10808,7 +10814,7 @@
    ]
   },
   "158-328": {
-   "fetched_at": "2026-12-21T15:13:07+00:00",
+   "fetched_at": "2026-12-22T13:57:40+00:00",
    "vidtakendur": [
     "Bláskógabyggð",
     "Bændasamtök Íslands",
@@ -11356,7 +11362,7 @@
    ]
   },
   "158-340": {
-   "fetched_at": "2026-12-21T15:13:05+00:00",
+   "fetched_at": "2026-12-22T13:57:38+00:00",
    "vidtakendur": [
     "Embætti landlæknis",
     "Fjarskiptastofa",
@@ -11444,7 +11450,7 @@
    ]
   },
   "158-364": {
-   "fetched_at": "2026-12-21T15:13:03+00:00",
+   "fetched_at": "2026-12-22T13:57:36+00:00",
    "vidtakendur": [
     "BSRB",
     "Byggðastofnun",
@@ -11517,7 +11523,7 @@
    "skiladi": []
   },
   "158-389": {
-   "fetched_at": "2026-12-21T15:13:00+00:00",
+   "fetched_at": "2026-12-22T13:57:33+00:00",
    "vidtakendur": [
     "BHM",
     "BSRB",
@@ -11565,7 +11571,7 @@
    "skiladi": []
   },
   "158-387": {
-   "fetched_at": "2026-12-21T15:13:01+00:00",
+   "fetched_at": "2026-12-22T13:57:33+00:00",
    "vidtakendur": [
     "Bændasamtök Íslands",
     "Fjórðungssamband Vestfirðinga",
@@ -11614,7 +11620,7 @@
    "skiladi": []
   },
   "158-391": {
-   "fetched_at": "2026-12-21T15:12:59+00:00",
+   "fetched_at": "2026-12-22T13:57:32+00:00",
    "vidtakendur": [
     "Barnaheill",
     "Félag framhaldsskólakennara",
@@ -11659,7 +11665,7 @@
    "skiladi": []
   },
   "158-367": {
-   "fetched_at": "2026-12-21T15:13:02+00:00",
+   "fetched_at": "2026-12-22T13:57:34+00:00",
    "vidtakendur": [
     "BHM",
     "BSRB",
