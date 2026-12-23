@@ -1,7 +1,49 @@
 {
-  "generated_at": "2026-12-22T13:57:31+00:00",
+  "generated_at": "2026-12-23T13:44:48+00:00",
   "lthing": 158,
   "items": [
+    {
+      "kind": "skjol",
+      "title": "Skjal nr. 705 - mál 292: brottfall laga um Söfnunarsjóð lífeyrisréttinda",
+      "link": "https://www.althingi.is/altext/158/s/705.html?utm_medium=rss",
+      "published": "2026-12-22",
+      "summary": "Lög frá Alþingi. Flutningsmaður: fjmrh."
+    },
+    {
+      "kind": "skjol",
+      "title": "Skjal nr. 704 - mál 402: fjáraukalög 2026",
+      "link": "https://www.althingi.is/altext/158/s/704.html?utm_medium=rss",
+      "published": "2026-12-22",
+      "summary": "Lög frá Alþingi. Flutningsmaður: fjmrh."
+    },
+    {
+      "kind": "skjol",
+      "title": "Skjal nr. 703 - mál 1: fjárlög 2027",
+      "link": "https://www.althingi.is/altext/158/s/703.html?utm_medium=rss",
+      "published": "2026-12-22",
+      "summary": "Lög frá Alþingi. Flutningsmaður: fjmrh."
+    },
+    {
+      "kind": "skjol",
+      "title": "Skjal nr. 702 - mál 441: atvinnuleysistryggingar",
+      "link": "https://www.althingi.is/altext/158/s/702.html?utm_medium=rss",
+      "published": "2026-12-22",
+      "summary": "Fsp. til skrifl. svars. Flutningsmaður: DME"
+    },
+    {
+      "kind": "skjol",
+      "title": "Skjal nr. 701 - mál 440: viðbúnaður vegna ógna af völdum gervigreindar",
+      "link": "https://www.althingi.is/altext/158/s/701.html?utm_medium=rss",
+      "published": "2026-12-22",
+      "summary": "Fsp. til skrifl. svars. Flutningsmaður: HHL"
+    },
+    {
+      "kind": "skjol",
+      "title": "Skjal nr. 679 - mál 95: útreikningur veiðigjalds",
+      "link": "https://www.althingi.is/altext/158/s/679.html?utm_medium=rss",
+      "published": "2026-12-22",
+      "summary": "Svar. Flutningsmaður: atvvrh."
+    },
     {
       "kind": "skjol",
       "title": "Skjal nr. 700 - mál 439: ráðning nýs forstjóra Landsvirkjunar",
@@ -462,7 +504,7 @@
       "title": "Skjal nr. 635 - mál 233: aðlögunarkerfi landamæra vegna kolefnis",
       "link": "https://www.althingi.is/altext/158/s/635.html?utm_medium=rss",
       "published": "2026-12-16",
-      "summary": "Lög frá Alþingi. Flutningsmaður: umhv.- og loftslrh."
+      "summary": "Lög frá Alþingi. Lög nr. 116/2026 <br /> Flutningsmaður: umhv.- og loftslrh."
     },
     {
       "kind": "skjol",
@@ -659,48 +701,6 @@
       "link": "https://www.althingi.is/altext/158/s/608.html?utm_medium=rss",
       "published": "2026-12-11",
       "summary": "Breytingartillaga. Flutningsmaður: am"
-    },
-    {
-      "kind": "skjol",
-      "title": "Skjal nr. 595 - mál 155: varfærniskröfur til verðbréfafyrirtækja",
-      "link": "https://www.althingi.is/altext/158/s/595.html?utm_medium=rss",
-      "published": "2026-12-10",
-      "summary": "Nefndarálit með breytingatillögu. Flutningsmaður: ev"
-    },
-    {
-      "kind": "skjol",
-      "title": "Skjal nr. 604 - mál 1: fjárlög 2027",
-      "link": "https://www.althingi.is/altext/158/s/604.html?utm_medium=rss",
-      "published": "2026-12-10",
-      "summary": "Nefndarálit. Flutningsmaður: fl"
-    },
-    {
-      "kind": "skjol",
-      "title": "Skjal nr. 607 - mál 1: fjárlög 2027",
-      "link": "https://www.althingi.is/altext/158/s/607.html?utm_medium=rss",
-      "published": "2026-12-10",
-      "summary": "Breytingartillaga. Flutningsmaður: fl"
-    },
-    {
-      "kind": "skjol",
-      "title": "Skjal nr. 594 - mál 1: fjárlög 2027",
-      "link": "https://www.althingi.is/altext/158/s/594.html?utm_medium=rss",
-      "published": "2026-12-10",
-      "summary": "Nefndarálit. Flutningsmaður: fl"
-    },
-    {
-      "kind": "skjol",
-      "title": "Skjal nr. 606 - mál 1: fjárlög 2027",
-      "link": "https://www.althingi.is/altext/158/s/606.html?utm_medium=rss",
-      "published": "2026-12-10",
-      "summary": "Breytingartillaga. Flutningsmaður: NTF"
-    },
-    {
-      "kind": "skjol",
-      "title": "Skjal nr. 605 - mál 1: fjárlög 2027",
-      "link": "https://www.althingi.is/altext/158/s/605.html?utm_medium=rss",
-      "published": "2026-12-10",
-      "summary": "Breytingartillaga. Flutningsmaður: fl"
     }
   ]
 }
